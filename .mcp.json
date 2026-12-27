@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "geoaipilot-core-web-vitals": { "type": "http", "url": "https://vitals.geoaipilot.com/mcp" }
+  }
+}

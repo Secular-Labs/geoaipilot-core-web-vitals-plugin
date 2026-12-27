@@ -1,0 +1,15 @@
+{
+  "name": "geoaipilot-core-web-vitals",
+  "displayName": "Google Core Web Vitals by GEOAIPilot",
+  "version": "1.0.0",
+  "description": "Check a page's real loading, responsiveness and stability figures, find what slows it down, and fix it in your code. Not affiliated with or endorsed by Google.",
+  "author": { "name": "GEOAIPilot by Secular Labs", "url": "https://geoaipilot.com" },
+  "homepage": "https://geoaipilot.com/connectors/core-web-vitals",
+  "repository": "https://github.com/Secular-Labs/geoaipilot-core-web-vitals-plugin",
+  "license": "MIT",
+  "keywords": ["core-web-vitals", "page-speed", "lcp", "inp", "cls"],
+  "documentationUrl": "https://geoaipilot.com/connectors/core-web-vitals",
+  "supportUrl": "https://geoaipilot.com/contact#support",
+  "privacyPolicyUrl": "https://geoaipilot.com/privacy#core-web-vitals",
+  "termsOfServiceUrl": "https://geoaipilot.com/terms"
+}
